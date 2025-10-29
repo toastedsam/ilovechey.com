@@ -1,0 +1,113 @@
+@font-face {
+  font-family: Determination; /* set name */
+  src: url(DeterminationMonoWeb.woff); /* url of the font */
+}
+
+@font-face {
+    font-family: MLP;
+    src: url(FriendshipIsMagic.woff);
+}
+
+@font-face {
+    font-family: Amy;
+    src: url(Ammys\ Handwriting.woff);
+}
+
+body {
+    background-image: url("bg.jpg");
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#laceleft {
+    position: fixed;
+    top: 0;
+    left: -5vw;
+    width: 15vw;
+    height: 100vw;
+}
+
+#laceright {
+    position: fixed;
+    top: 0;
+    right: -5vw;
+    width: 15vw;
+    height: 100vw;
+}
+
+#main {
+    margin-left: 10vw;
+    margin-right: 10vw;
+    background-image: linear-gradient(rgb(196, 255, 168) 50%, rgba(0, 0, 0, 0));
+    border-radius: 15px;
+}
+
+#ilovechey {
+    background-color: hotpink;
+    border-radius: 10px;
+    font-size: 4em;
+}
+
+.comtext {
+    display: inline;
+    font-family: 'MLP';
+    font-size: 3em;
+}
+
+#cheygif {
+    height: 256px;
+    margin-left: 10px;
+    image-rendering: pixelated;
+}
+
+#intro {
+    border: solid;
+    min-width: 40%;
+    margin-left: 10px;
+    margin-right: auto;
+    font-size: 2em;
+    font-family: 'Determination';
+    color: white;
+    background-color: black;
+    padding: 2px;
+}
+
+.reasons li {
+    background-color: hotpink;
+    list-style: none;
+    font-size: 2em;
+    font-family: 'Amy';
+    margin-left:5px;
+    margin-right:5px; 
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.reasons > li::before { 
+    background-color: hotpink;
+    margin-right: 5px;
+    padding: 0 5px;
+    content: "•";
+    border-radius: 10px;
+    font-family: sans-serif;
+}
+
+#imgsleft {
+    width:20%;
+    margin-left: 10px;
+}
+
+#imgsleft > img {
+    max-width: 100%;
+}
+
+#imgsright {
+    width:20%;
+    text-align: right;
+    margin-right: 10px;
+}
+
+#imgsright > img {
+    max-width: 100%;
+}
