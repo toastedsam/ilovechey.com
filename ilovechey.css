@@ -13,6 +13,12 @@
     src: url(Ammys\ Handwriting.woff);
 }
 
+@media (max-width: 768px) {
+    #firstpart{
+        flex-direction: column;
+    }
+}
+
 body {
     background-image: url("bg.jpg");
     background-attachment: fixed;
